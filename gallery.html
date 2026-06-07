@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gallery | New Gupta Bakers</title>
+<!-- Fonts & Icons -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,600;0,700;1,400&amp;family=Playfair+Display:wght@600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&amp;family=Playfair+Display:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary": "#ffffff",
+                    "inverse-on-surface": "#eaf1ff",
+                    "inverse-surface": "#27313e",
+                    "secondary": "#605f53",
+                    "primary-fixed-dim": "#ffb77d",
+                    "on-tertiary-fixed": "#351000",
+                    "on-tertiary-fixed-variant": "#6d391e",
+                    "surface-variant": "#d9e3f4",
+                    "inverse-primary": "#ffb77d",
+                    "on-primary-container": "#fffbff",
+                    "surface-tint": "#904d00",
+                    "surface-dim": "#d1dbec",
+                    "secondary-container": "#e6e3d3",
+                    "surface-bright": "#f8f9ff",
+                    "outline": "#887364",
+                    "on-error-container": "#93000a",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-highest": "#d9e3f4",
+                    "tertiary": "#864d31",
+                    "on-tertiary-container": "#fffbff",
+                    "on-surface-variant": "#554336",
+                    "on-secondary-fixed": "#1c1c13",
+                    "surface-container-low": "#eef4ff",
+                    "on-error": "#ffffff",
+                    "primary-container": "#b15f00",
+                    "surface-container": "#e5eeff",
+                    "on-secondary-fixed-variant": "#48473c",
+                    "on-primary-fixed-variant": "#6e3900",
+                    "on-surface": "#121c28",
+                    "secondary-fixed": "#e6e3d3",
+                    "on-background": "#121c28",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-fixed-dim": "#cac7b8",
+                    "on-primary": "#ffffff",
+                    "tertiary-fixed": "#ffdbcc",
+                    "error": "#ba1a1a",
+                    "background": "#f8f9ff",
+                    "primary-fixed": "#ffdcc3",
+                    "on-secondary-container": "#666558",
+                    "surface-container-high": "#dfe9fa",
+                    "primary": "#8d4b00",
+                    "surface": "#f8f9ff",
+                    "tertiary-container": "#a36547",
+                    "error-container": "#ffdad6",
+                    "outline-variant": "#dbc2b0",
+                    "tertiary-fixed-dim": "#ffb694",
+                    "on-primary-fixed": "#2f1500"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "20px",
+                    "xs": "8px",
+                    "base": "4px",
+                    "md": "24px",
+                    "lg": "40px",
+                    "sm": "16px",
+                    "container-max": "1200px",
+                    "xl": "64px"
+            },
+            "fontFamily": {
+                    "label-md": ["Montserrat"],
+                    "headline-md": ["Playfair Display"],
+                    "body-lg": ["Montserrat"],
+                    "display-lg": ["Playfair Display"],
+                    "headline-sm": ["Playfair Display"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "body-md": ["Montserrat"]
+            },
+            "fontSize": {
+                    "label-md": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "display-lg-mobile": ["36px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .grain-overlay {
+            background-image: url("https://www.transparenttextures.com/patterns/natural-paper.png");
+            opacity: 0.05;
+            pointer-events: none;
+        }
+        .masonry-grid {
+            columns: 1;
+        }
+        @media (min-width: 768px) { .masonry-grid { columns: 2; } }
+        @media (min-width: 1024px) { .masonry-grid { columns: 3; } }
+        .masonry-item {
+            break-inside: avoid;
+            margin-bottom: 24px;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/90 dark:bg-surface-dim/90 backdrop-blur-md shadow-sm">
+<nav class="flex justify-between items-center w-full px-gutter max-w-container-max mx-auto h-20">
+<div class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed-dim">
+                New Gupta Bakers
+            </div>
+<div class="hidden md:flex gap-lg items-center">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="index.html">Home</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="product.html">Products</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="gallery.html">About Us</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="contact.html">Contact</a>
+</div>
+<div class="flex items-center gap-sm">
+<button class="hidden lg:flex items-center gap-xs px-sm py-xs bg-[#25D366] text-white rounded-full font-label-md text-label-md shadow-md active:scale-95 transition-transform">
+<span class="material-symbols-outlined !text-[18px]">chat</span>
+                    Order on WhatsApp
+                </button>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined text-[32px]">menu</span>
+</button>
+</div>
+</nav>
+</header>
+<main class="pt-32 pb-xl relative">
+<div class="grain-overlay absolute inset-0 z-0"></div>
+<!-- Header Section -->
+<section class="px-gutter max-w-container-max mx-auto text-center mb-xl relative z-10">
+<span class="inline-block px-4 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-md text-label-md mb-sm">
+                Lucknow's Heritage Gallery
+            </span>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-sm">A Slice of Tradition</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto italic">
+                From the bustling streets of Aminabad to your dining table, explore the artisanal craftsmanship of our daily bakes.
+            </p>
+</section>
+<!-- Gallery Grid (Masonry) -->
+<section class="px-gutter max-w-container-max mx-auto relative z-10">
+<div class="masonry-grid gap-md">
+<!-- Item 1: Store Exterior -->
+<div class="masonry-item group relative overflow-hidden rounded-xl shadow-sm hover:shadow-xl transition-all duration-300">
+<img alt="Storefront" class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A charming, sun-drenched traditional bakery storefront in Aminabad, Lucknow, featuring large glass windows displaying golden-brown pastries. The architectural style blends colonial heritage with modern warmth, using cream-colored stone and warm wooden accents. The lighting is early morning gold, casting soft shadows on the clean pavement outside. The vibe is welcoming, artisanal, and deeply rooted in local history." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwS9sUO04MK-BkpbZ554Gm36REmgFQ6b1rh9YZdiBwBTK7fSybaq8bUukyzlie5PMiCiPCYPI3aJvB3spdEXkKTKaJmeC1ukLyFTf89mYAOY9RckKvAmPFumKEQZpP5rS6j8dbQoC1e2wOLwhlSIsRaOSPvezfE3zunh0ZE-hNepVnSqr_M-KQRdIEDcWWKYI6yxpeThPvbKbIlmadPBKFMhgFpKhM8rKEkuYNhdIf6S8UMe-Ttd-IEn_rt-FQsyCIxC6VOOWuTvo"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-md text-white">
+<p class="font-headline-sm text-headline-sm">The Aminabad Landmark</p>
+<p class="font-label-md text-label-md">Our Heritage Storefront</p>
+</div>
+</div>
+<!-- Item 2: Celebration Cake -->
+<div class="masonry-item group relative overflow-hidden rounded-xl shadow-sm hover:shadow-xl transition-all duration-300">
+<img alt="Chocolate Truffle Cake" class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A decadent three-tier chocolate truffle cake with rich, glossy ganache dripping down the sides, topped with fresh raspberries and gold leaf. The lighting is soft and dramatic, highlighting the velvet texture of the cocoa. Set against a warm, out-of-focus bakery interior with wooden shelves. This high-end food photography captures a premium, artisanal feel with a deep berry and chocolate brown palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3Q5rnIqPflZXonZbgJLFw8002tO8hWLiTJB2Giie3HsiZ7qfcbjSR_9MM6DpFLcqhWEHTn3Ir5IUsbfWPlPxbTJZuiS2eQKbq5XGlqwk7vEYcU5A7V-qQ6V0xMqi4JmPP8yP7_yyJA6DLM6qf3zrOUuMzUbPKEXqcdX4ZdHjMJBtycyPF8xTzuiycJBHKBTbLoEuxng1UI1i-0nAFS3ZQkF1hy4Iu7E-YpDRi1Hu0ywW1UrvqKynILLonnrg-W_ln1OzOKW9ye84"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-md text-white">
+<p class="font-headline-sm text-headline-sm">Royal Truffle</p>
+<p class="font-label-md text-label-md">Signature Celebration Series</p>
+</div>
+</div>
+<!-- Item 3: Fresh Biscuits -->
+<div class="masonry-item group relative overflow-hidden rounded-xl shadow-sm hover:shadow-xl transition-all duration-300">
+<img alt="Bakery Biscuits" class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Close-up shot of traditional Indian bakery biscuits and cookies arranged in a rustic wooden tray. The biscuits are golden and perfectly baked, with visible textures of carom seeds and butter. Soft morning light enters from a side window, creating a tactile and 'home-baked' atmosphere. The colors are warm honey, toasted wheat, and rich cream, evoking a sense of smell and artisanal quality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAs3mvYHhOGVXpnIJlC3WNql9mxi-Es5Xh000kK2lie0sr9k4_UCWkv7d6NcFaidHVoMe33zHoRCf46sU2oW3ajs0UGCoxOZBn1toyX2Ll5F9WG43gT0p1PXaeVtx7ieDdTQgWUZL1iTQ5wpdKzifTarLD4RPJafIYZJyrMQVefz3AUlX032YQSn4vAHg1dEejv9AvtNDmJhuVX7Gy9FZNOPvBBMRvtpjhYlMGoj9C2RA19uKlT-S5CYG17rQp6XSiHWz7-dCCN3Is"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-md text-white">
+<p class="font-headline-sm text-headline-sm">Tea-Time Classics</p>
+<p class="font-label-md text-label-md">Traditional Handmade Cookies</p>
+</div>
+</div>
+<!-- Item 4: Bakers at Work -->
+<div class="masonry-item group relative overflow-hidden rounded-xl shadow-sm hover:shadow-xl transition-all duration-300">
+<img alt="Baker kneeding dough" class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A professional baker in a clean white apron dusting flour onto fresh dough on a large marble countertop. Particles of flour are suspended in the air, caught in a ray of sunlight. The background shows a commercial oven and warm bread loaves cooling on racks. The scene is atmospheric and captures the 'warmth of the hearth' with a focuses on craftsmanship and purity of ingredients." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-XeQnaTxG8bbNRRIXVK6gWEK6KQ5FrzyvlU2eYZSezHdyL3NVAFLefU4fNE6_CTMsMSLaq6UcFSD3OOBx3lZcvoEidxqfqclllpLRJIPBawh_A9XeB43bqdL57ZNqmO-ugsPemk1tc3L5mvJGeHpZt2keJl9MYdqcUjJusYSo4pfz6MxyaAzOZsZSdpfvs7hB5OhFXXnn0PMSeyxDISVEO6HUVq2ew_9YMKokG3IGEFDNw6tECRyaDXBoX2e-88v27UVy63qaL4Q"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-md text-white">
+<p class="font-headline-sm text-headline-sm">The Artisan Touch</p>
+<p class="font-label-md text-label-md">Crafted with Love in Lucknow</p>
+</div>
+</div>
+<!-- Item 5: Pastry Display -->
+<div class="masonry-item group relative overflow-hidden rounded-xl shadow-sm hover:shadow-xl transition-all duration-300">
+<img alt="Fruit Pastries" class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A vibrant display of assorted fruit tarts and pastries with colorful glazes and fresh berry toppings arranged neatly in a bright refrigerated case. The lighting is high-key and clean, reflecting off the polished glass. The aesthetic is modern and professional, showcasing the variety and freshness of the bakery's daily offerings in a sun-drenched storefront setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzvLuIofEjhTA_RuSQxU-R_3MOTuQ0PcuxkNFfT6Ki13wt8H79hSA11ELQpHFrGIJAK91oXBNk_TgAm8YB7bZcPa2fhAWyusMrRj7QhUUPBWMpKFHGhn1hoWLLuidVDe555lCKBf9yzkqk73HR7g_RQ2xdzRySlRXerA7ILmu6LURHO6_tLmES8u9cIcnB4D5TZU5FVi51A_GglsOMmCl_zsJrZAdFlOvPftvq_DtSbcFpUOsB8d4YTjiXEPH_E_RIGnJ2B6A6EEE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-md text-white">
+<p class="font-headline-sm text-headline-sm">Daily Freshness</p>
+<p class="font-label-md text-label-md">Seasonal Fruit Selections</p>
+</div>
+</div>
+<!-- Item 6: Store Interior -->
+<div class="masonry-item group relative overflow-hidden rounded-xl shadow-sm hover:shadow-xl transition-all duration-300">
+<img alt="Interior Seating" class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Modern and cozy interior of a high-end bakery café in Lucknow. The design features soft cream walls, warm chocolate brown wood furniture, and ambient pendant lighting. Patrons are seen in the blurred background enjoying coffee and cake. The atmosphere is inviting, dependable, and spacious, mirroring the 'breathable' nature of fresh dough through clean lines and natural textures." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzs1Qih9O4s_2ChG_XugMhEIJIFwOzrVOEW2q9okuH7t9iXT8xew-oqbl6S0XwMkwUTRssO8K86WZTg5tBACHsyVEKmbwR5ikR5qXG7NFWWQLPNEZt9UHTfHyBJ9W4puIVM5DLtBOpGnz7xLdJ_3D2RzMiZ2EquyB1ePElD1AZB1T0vLaOLv8BrVKTKBHnCXHXEBns0W0fqYCBfVRJdRQH_5qJfT_qljbfTxplHrhN7HPZ1Y8kW7DRQ_NsLdakvYi3k7OahraoEVA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-md text-white">
+<p class="font-headline-sm text-headline-sm">The Bakehouse Café</p>
+<p class="font-label-md text-label-md">Your Neighborhood Comfort Spot</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Instagram CTA -->
+<section class="mt-xl px-gutter max-w-container-max mx-auto text-center py-xl bg-surface-container rounded-3xl relative overflow-hidden">
+<div class="relative z-10 flex flex-col items-center">
+<span class="material-symbols-outlined text-[48px] text-primary mb-sm">camera_enhance</span>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-xs">Caught our eye?</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-lg max-w-lg">
+                    Follow us on Instagram for daily bakes, special Lucknowi treats, and a behind-the-scenes look at our kitchen.
+                </p>
+<a class="inline-flex items-center gap-xs px-xl py-sm bg-primary text-on-primary rounded-full font-label-md text-label-md shadow-lg hover:shadow-xl transition-all active:scale-95" href="#">
+                    Follow @NewGuptaBakers
+                </a>
+</div>
+<!-- Decorative circle -->
+<div class="absolute -bottom-20 -right-20 w-64 h-64 bg-primary-container/20 rounded-full blur-3xl"></div>
+<div class="absolute -top-20 -left-20 w-64 h-64 bg-tertiary-container/10 rounded-full blur-3xl"></div>
+</section>
+<!-- Local Trust Badge -->
+<div class="fixed bottom-gutter right-gutter z-40 hidden md:block">
+<div class="bg-tertiary text-on-tertiary p-4 rounded-full shadow-lg flex flex-col items-center justify-center w-24 h-24 text-center border-4 border-surface border-double group hover:scale-110 transition-transform cursor-pointer">
+<span class="material-symbols-outlined !text-[20px]" style="font-variation-settings: 'FILL' 1;">stars</span>
+<span class="font-label-md text-[10px] leading-tight mt-1">FRESH IN LUCKNOW</span>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-xl border-t border-outline-variant bg-inverse-surface dark:bg-surface-container-lowest py-lg">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-lg px-gutter max-w-container-max mx-auto">
+<div class="flex flex-col gap-sm">
+<div class="font-headline-sm text-headline-sm text-surface-bright">New Gupta Bakers</div>
+<p class="text-surface-variant opacity-80 font-body-md text-body-md">
+                    Bringing the warmth of artisanal baking to the heart of Lucknow since 1950. Experience the heritage in every bite.
+                </p>
+</div>
+<div class="flex flex-col gap-sm">
+<h4 class="text-primary-fixed-dim font-label-md text-label-md uppercase tracking-wider">Quick Info</h4>
+<ul class="flex flex-col gap-xs">
+<li class="flex items-center gap-xs text-surface-variant opacity-80 hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined !text-[18px]">location_on</span>
+                        Aminabad, Lucknow, UP
+                    </li>
+<li class="flex items-center gap-xs text-surface-variant opacity-80 hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined !text-[18px]">schedule</span>
+                        Open: 9 AM - 10 PM
+                    </li>
+</ul>
+</div>
+<div class="flex flex-col gap-sm">
+<h4 class="text-primary-fixed-dim font-label-md text-label-md uppercase tracking-wider">Connect</h4>
+<div class="flex gap-md">
+<a class="text-surface-variant opacity-80 hover:text-primary-fixed transition-all" href="#">Facebook</a>
+<a class="text-surface-variant opacity-80 hover:text-primary-fixed transition-all" href="#">Instagram</a>
+<a class="text-surface-variant opacity-80 hover:text-primary-fixed transition-all" href="#">Reviews</a>
+</div>
+<button class="mt-base text-left text-surface-variant opacity-60 font-label-md text-[12px]">
+                    © 2024 New Gupta Bakers. Aminabad, Lucknow. All rights reserved.
+                </button>
+</div>
+</div>
+</footer>
+<!-- SideNavBar (Mobile Only) -->
+<aside class="fixed left-0 top-0 h-screen w-64 bg-surface dark:bg-surface-container-high flex flex-col z-[60] shadow-xl -translate-x-full transition-transform duration-300 md:hidden" id="side-nav">
+<div class="p-gutter border-b border-outline-variant">
+<div class="font-headline-sm text-headline-sm text-primary">New Gupta Bakers</div>
+<p class="text-[12px] text-on-surface-variant opacity-70">Lucknow's Finest Since 19XX</p>
+</div>
+<nav class="flex-1 py-md">
+<a class="text-on-surface-variant flex items-center px-4 py-3 mx-2 hover:bg-secondary-container/50 rounded-lg" href="#">
+<span class="material-symbols-outlined mr-4">home</span>
+<span class="font-label-md text-label-md">Home</span>
+</a>
+<a class="bg-primary-container text-on-primary-container rounded-lg mx-2 flex items-center px-4 py-3 translate-x-1 transition-transform" href="#">
+<span class="material-symbols-outlined mr-4">photo_library</span>
+<span class="font-label-md text-label-md">Gallery</span>
+</a>
+<a class="text-on-surface-variant flex items-center px-4 py-3 mx-2 hover:bg-secondary-container/50 rounded-lg" href="#">
+<span class="material-symbols-outlined mr-4">restaurant_menu</span>
+<span class="font-label-md text-label-md">Menu</span>
+</a>
+<a class="text-on-surface-variant flex items-center px-4 py-3 mx-2 hover:bg-secondary-container/50 rounded-lg" href="#">
+<span class="material-symbols-outlined mr-4">local_cafe</span>
+<span class="font-label-md text-label-md">Local Deals</span>
+</a>
+<a class="text-on-surface-variant flex items-center px-4 py-3 mx-2 hover:bg-secondary-container/50 rounded-lg" href="#">
+<span class="material-symbols-outlined mr-4">call</span>
+<span class="font-label-md text-label-md">Contact</span>
+</a>
+</nav>
+<div class="p-4">
+<button class="w-full py-3 bg-primary text-on-primary rounded-xl font-label-md shadow-md">
+                Order Now
+            </button>
+</div>
+</aside>
+<!-- Overlay for SideNav -->
+<div class="fixed inset-0 bg-black/30 z-[55] hidden backdrop-blur-sm" id="nav-overlay"></div>
+<script>
+        const sideNav = document.getElementById('side-nav');
+        const overlay = document.getElementById('nav-overlay');
+        const menuBtn = document.querySelector('button.md\\:hidden');
+
+        function toggleNav() {
+            sideNav.classList.toggle('-translate-x-full');
+            overlay.classList.toggle('hidden');
+        }
+
+        menuBtn.addEventListener('click', toggleNav);
+        overlay.addEventListener('click', toggleNav);
+
+        // Simple scroll reveal for gallery items
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-8');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.masonry-item').forEach(item => {
+            item.classList.add('opacity-0', 'translate-y-8', 'transition-all', 'duration-700');
+            observer.observe(item);
+        });
+    </script>
+</body></html>

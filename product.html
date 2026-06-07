@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Our Products | New Gupta Bakers</title>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,600;0,700;1,400&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary": "#ffffff",
+                    "inverse-on-surface": "#eaf1ff",
+                    "inverse-surface": "#27313e",
+                    "secondary": "#605f53",
+                    "primary-fixed-dim": "#ffb77d",
+                    "on-tertiary-fixed": "#351000",
+                    "on-tertiary-fixed-variant": "#6d391e",
+                    "surface-variant": "#d9e3f4",
+                    "inverse-primary": "#ffb77d",
+                    "on-primary-container": "#fffbff",
+                    "surface-tint": "#904d00",
+                    "surface-dim": "#d1dbec",
+                    "secondary-container": "#e6e3d3",
+                    "surface-bright": "#f8f9ff",
+                    "outline": "#887364",
+                    "on-error-container": "#93000a",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-highest": "#d9e3f4",
+                    "tertiary": "#864d31",
+                    "on-tertiary-container": "#fffbff",
+                    "on-surface-variant": "#554336",
+                    "on-secondary-fixed": "#1c1c13",
+                    "surface-container-low": "#eef4ff",
+                    "on-error": "#ffffff",
+                    "primary-container": "#b15f00",
+                    "surface-container": "#e5eeff",
+                    "on-secondary-fixed-variant": "#48473c",
+                    "on-primary-fixed-variant": "#6e3900",
+                    "on-surface": "#121c28",
+                    "secondary-fixed": "#e6e3d3",
+                    "on-background": "#121c28",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-fixed-dim": "#cac7b8",
+                    "on-primary": "#ffffff",
+                    "tertiary-fixed": "#ffdbcc",
+                    "error": "#ba1a1a",
+                    "background": "#f8f9ff",
+                    "primary-fixed": "#ffdcc3",
+                    "on-secondary-container": "#666558",
+                    "surface-container-high": "#dfe9fa",
+                    "primary": "#8d4b00",
+                    "surface": "#f8f9ff",
+                    "tertiary-container": "#a36547",
+                    "error-container": "#ffdad6",
+                    "outline-variant": "#dbc2b0",
+                    "tertiary-fixed-dim": "#ffb694",
+                    "on-primary-fixed": "#2f1500"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "20px",
+                    "xs": "8px",
+                    "base": "4px",
+                    "md": "24px",
+                    "lg": "40px",
+                    "sm": "16px",
+                    "container-max": "1200px",
+                    "xl": "64px"
+            },
+            "fontFamily": {
+                    "label-md": ["Montserrat"],
+                    "headline-md": ["Playfair Display"],
+                    "body-lg": ["Montserrat"],
+                    "display-lg": ["Playfair Display"],
+                    "headline-sm": ["Playfair Display"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "body-md": ["Montserrat"]
+            },
+            "fontSize": {
+                    "label-md": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "display-lg-mobile": ["36px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(8px);
+        }
+        .grainy-overlay {
+            background-image: url("https://www.transparenttextures.com/patterns/natural-paper.png");
+            opacity: 0.03;
+            pointer-events: none;
+        }
+        .product-card-shadow {
+            box-shadow: 0px 4px 20px rgba(69, 26, 3, 0.05);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-primary-fixed-dim selection:text-on-primary-fixed">
+<!-- Grainy texture for "Modern Tactile" feel -->
+<div class="fixed inset-0 grainy-overlay z-[9999]"></div>
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/90 dark:bg-surface-dim/90 backdrop-blur-md shadow-sm">
+<nav class="flex justify-between items-center w-full px-gutter max-w-container-max mx-auto h-20">
+<div class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed-dim">
+                New Gupta Bakers
+            </div>
+<!-- Desktop Links -->
+<div class="hidden md:flex items-center gap-lg">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="index.html">Home</a>
+<a class="font-label-md text-label-md text-primary font-bold border-b-2 border-primary pb-1" href="product.html">Products</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="gallery.html">About Us</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="contact.html">Contact</a>
+</div>
+<!-- Actions -->
+<div class="flex items-center gap-sm">
+<button class="hidden lg:flex items-center gap-xs px-sm py-2 rounded-full border border-outline text-primary font-label-md text-label-md hover:bg-primary-container/10 transition-colors">
+<span class="material-symbols-outlined">call</span>
+                    Call Now
+                </button>
+<button class="flex items-center gap-xs px-sm py-2 rounded-full bg-[#25D366] text-white font-label-md text-label-md hover:opacity-90 active:scale-95 transition-all">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">chat</span>
+                    Order on WhatsApp
+                </button>
+</div>
+</nav>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative h-[409px] min-h-[300px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover brightness-75" data-alt="A high-resolution, close-up shot of an artisanal bakery display featuring freshly baked sourdough loaves, golden croissants, and delicate pastries. The lighting is warm and golden, mimicking a sunny morning in a Lucknow storefront. The atmosphere is inviting and tactile, emphasizing the artisanal heritage of the bakery with soft cream and deep chocolate brown tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkGgWV0IglVq5apqVvx3G14dQWUy_PCCB80HuNPKTLvDTXxHULKAvm53vJ83BdAj8DYjKCEvtALhxNMB3hNp-VoBrczv1y5GO33awBikgaMOvLhaqH5geDMfQR_Abgbkko0u7kkJuqmDDALVHinLNlKcz5wSsf4389vwIP07Z12rW6aAQ9JW775GyeP2G-0lDY76VzoIqnLYO5aNyBYggavQwHKE3XwLICFKHVOYNDFciB7OM4mbAZ6w7N9R1Ce6-gE6bcwNOnkNU"/>
+</div>
+<div class="relative z-10 px-gutter max-w-container-max mx-auto w-full text-white">
+<span class="inline-block px-4 py-1 rounded-full bg-tertiary-container/80 backdrop-blur-sm text-on-tertiary-container font-label-md text-label-md mb-sm">
+                    Lucknow's Finest Since 19XX
+                </span>
+<h1 class="font-display-lg text-display-lg md:text-display-lg mb-xs">Taste the Tradition</h1>
+<p class="font-body-lg text-body-lg max-w-xl opacity-90">From morning bakes to celebration centerpieces, every bite at New Gupta Bakers is a promise of quality and warmth.</p>
+</div>
+</section>
+<!-- Product Exploration -->
+<section class="px-gutter max-w-container-max mx-auto py-xl">
+<!-- Filter Bar -->
+<div class="flex flex-col gap-lg mb-xl">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-md">
+<div>
+<h2 class="font-headline-md text-headline-md text-primary mb-xs">Explore Our Menu</h2>
+<div class="flex items-center gap-xs text-on-surface-variant">
+<span class="material-symbols-outlined text-primary">verified</span>
+<span class="font-label-md text-label-md">Freshly baked in Aminabad, Lucknow</span>
+</div>
+</div>
+<div class="relative w-full md:w-64">
+<input class="w-full px-sm py-3 rounded-xl border border-outline-variant bg-surface-container-lowest focus:ring-2 focus:ring-primary focus:outline-none transition-all pl-12" placeholder="Search for treats..." type="text"/>
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline">search</span>
+</div>
+</div>
+<!-- Category Pills -->
+<div class="flex flex-wrap gap-xs">
+<button class="px-sm py-3 rounded-xl bg-primary text-on-primary font-label-md text-label-md shadow-lg transition-transform active:scale-95">All Items</button>
+<button class="px-sm py-3 rounded-xl bg-surface-container-high text-on-surface-variant font-label-md text-label-md hover:bg-secondary-container/50 transition-all active:scale-95">Custom Cakes</button>
+
+</div>
+</div>
+<!-- Bento Grid of Products -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-lg">
+<!-- Product Card 1 -->
+<div class="group flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden product-card-shadow border border-outline-variant/30 transition-transform hover:-translate-y-1">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A luxurious dark chocolate ganache cake decorated with edible gold leaf and fresh raspberries, set against a warm, rustic wooden background. The lighting is soft and focused, creating a high-end artisanal look that aligns with the New Gupta Bakers brand. Soft cream and deep chocolate tones dominate the scene, evoking a professional and mouth-watering aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbwruvcqk66sTlZ8rSHd2nRz_pW7TsJHgtYa-4jgea7E8CFjr4vL2rCkTwcmu86KlkTGAux3_1Wk50LCmhd6l15KJQt39NMDwzlurUjxplejIfn6rSjlUoJ_6ATi6bZ0wZnSwtrUTDIwwOCgJG9mniQjZx83z-U7mxZHa9XYUDOXtXWa0-TqtCtLr3rDVS-r8lPP4elr7K6FAD7ftyJZuTvCsG5UCslQ5j6bAAa3VPwHldDGf7mnzgooo73tvYmp1OGddw7GT73pA"/>
+<div class="absolute top-4 right-4">
+<span class="bg-tertiary text-on-tertiary px-3 py-1 rounded-full font-label-md text-label-md shadow-sm">Best Seller</span>
+</div>
+</div>
+<div class="p-sm flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Belgian Truffle Cake</h3>
+<span class="font-bold text-primary text-body-lg">₹850</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md flex-grow">Deep, rich Belgian chocolate ganache layered with moist chocolate sponge.</p>
+<button class="w-full flex justify-center items-center gap-xs py-3 rounded-lg bg-[#25D366] text-white font-label-md text-label-md hover:opacity-90 active:scale-95 transition-all">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">chat</span>
+                            Inquire on WhatsApp
+                        </button>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="group flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden product-card-shadow border border-outline-variant/30 transition-transform hover:-translate-y-1">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="An exquisite vanilla bean sponge cake with delicate pastel floral frosting, presented on a minimalist ceramic pedestal. The scene is bathed in natural morning light, emphasizing a soft cream and sunny aesthetic. This elegant design represents the artisanal quality of New Gupta Bakers, with a focus on clean lines and sophisticated, warm color palettes." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTEFQx1RpTxRXIz1vkPO1Hj6VQu1cqkYRi3e3u6hPWVlxjq4pCB0icL6ryxtGkj6vLyW9lQYA1pRxH3wgshdkmP_JIbXjmCar-q3Q7ZredSTwATNNORfuLHgGTZPhHZ_z8dgAION40C_6jMgwJAWWgbMXKDaBWCYNd5NeCLJL_DRmsau1u6D1uLXwW2foshZAqdPpLG91Q9436RGxqJfGzs8vWqz1IfFz-Qc1LAEYwWyGyJG8_Gr79ECjQ3wZYdZt1S9f45QS-gIc"/>
+</div>
+<div class="p-sm flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Classic Vanilla Bloom</h3>
+<span class="font-bold text-primary text-body-lg">₹650</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md flex-grow">Organic vanilla bean sponge with light, whipped vanilla buttercream.</p>
+<button class="w-full flex justify-center items-center gap-xs py-3 rounded-lg bg-[#25D366] text-white font-label-md text-label-md hover:opacity-90 active:scale-95 transition-all">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">chat</span>
+                            Inquire on WhatsApp
+                        </button>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="group flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden product-card-shadow border border-outline-variant/30 transition-transform hover:-translate-y-1">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="An assortment of gourmet colorful French macarons displayed in a modern bento-style box. The colors are vibrant yet sophisticated, including berry, honey, and chocolate tones. The background is a soft, textured cream surface that mirrors the Modern Tactile style of the bakery. The lighting is diffused and professional, highlighting the delicate textures of the cookies." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-CFSehz-rwx2UaJ2N6GauebEGOWw1E-G7rzpjo619cQPVi8bOhjKloxoBo0CpXO5tuKWQu-BQ14WpLLMgH4z3IQruCi0Z382UfUUG8WmdchsJK6DF6fW5wTh3UJ6DM73eo2kIPZbp-N21d6vytHFbHjZmwP_-djJDZD7TFUzryTq3a8waw_nUSXbzXad5y8_l92qee6X6FOKeetYFhaEMJgUgIuj1NVO6BF0DgD_nZsKKrAjb7w-R_-vGa3_z6NNDSj4UZ0LTpAk"/>
+</div>
+<div class="p-sm flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Artisan Macarons Box</h3>
+<span class="font-bold text-primary text-body-lg">₹450</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md flex-grow">Assorted set of 6 handcrafted French macarons in classic flavors.</p>
+<button class="w-full flex justify-center items-center gap-xs py-3 rounded-lg bg-[#25D366] text-white font-label-md text-label-md hover:opacity-90 active:scale-95 transition-all">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">chat</span>
+                            Inquire on WhatsApp
+                        </button>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="group flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden product-card-shadow border border-outline-variant/30 transition-transform hover:-translate-y-1">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A towering, multi-layered Red Velvet cake with smooth cream cheese frosting, garnished with edible rose petals. The lighting is dramatic but warm, creating deep shadows and bright highlights that emphasize the cake's velvety texture. The setting is a sophisticated bakery interior in Lucknow, using warm berry and honey tones to evoke luxury and artisan skill." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWjJ-Cuqgeh7LHLSbinphsSS6k60ZgcWH-jHbLeAmWo3Wq_pqq4L2_NC0YaUTXQtA1Ccq1qM0H--O7DjaRsP3G1r0gJRftXxeNrLT_EUDP52Q8XLOIFeeaXak00w06ojMhfQ3L14-keGHBDlWeNzI-XQYn4DGXnPSIV5L-nEkQMqgW_LKzOC5z5DvFK-Zidf07-xj9XruAFxzZUFD7gbrUQkbPxAh3ttfH6G-6LtcI7FYEn21ny3AzlDmgG5YD1Pa6ZgFk8OTimEs"/>
+</div>
+<div class="p-sm flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Red Velvet Royal</h3>
+<span class="font-bold text-primary text-body-lg">₹950</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md flex-grow">A velvet-smooth cocoa sponge with our signature tangy cream cheese frosting.</p>
+<button class="w-full flex justify-center items-center gap-xs py-3 rounded-lg bg-[#25D366] text-white font-label-md text-label-md hover:opacity-90 active:scale-95 transition-all">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">chat</span>
+                            Inquire on WhatsApp
+                        </button>
+</div>
+</div>
+<!-- Product Card 5 -->
+<div class="group flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden product-card-shadow border border-outline-variant/30 transition-transform hover:-translate-y-1">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A festive wicker gift basket overflowing with artisanal cookies, jarred savory snacks, and a custom cake box, all tied with a luxurious golden ribbon. The scene is styled for a high-end celebration in Lucknow, with warm ambient lighting and soft, tactile textures. The color palette focuses on golden honey, deep chocolate, and soft cream to emphasize a home-baked, premium feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHKGwmlVn3K3ZBA7PpNH-1xv711moYjAfZ0wiHek924spU3IoOBMd2Ie-ijQ7xdso798M_dPgWRYeQcvMZiIYzW50VR457PfYlfxczpHOhY_MAt8L8kx7G0A7rzLbDszoYTe_fk0OeHMZo16dTXnYuoyMv5BKpMRS3ylXBsn08vzCgnvW4BAnMP9oQSUTbWgoQpxKtJq4Yt2JT2QIbI35Zscj82UAqu0vdFZ9lgroZIgtma7cYjlUqfW3XT4K5CAc_gLihMNcHZ9Q"/>
+</div>
+<div class="p-sm flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Celebration Hamper</h3>
+<span class="font-bold text-primary text-body-lg">₹1,500</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md flex-grow">A curated selection of our best dry cakes, cookies, and savory treats.</p>
+<button class="w-full flex justify-center items-center gap-xs py-3 rounded-lg bg-[#25D366] text-white font-label-md text-label-md hover:opacity-90 active:scale-95 transition-all">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">chat</span>
+                            Inquire on WhatsApp
+                        </button>
+</div>
+</div>
+<!-- Product Card 6 -->
+<div class="group flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden product-card-shadow border border-outline-variant/30 transition-transform hover:-translate-y-1">
+<div class="relative h-64 overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Freshly baked loaves of sourdough and whole-grain bread resting on a cooling rack in a warm, flour-dusted kitchen. The lighting is soft and directional, highlighting the crisp, golden-brown crust and artisanal texture of the bread. This scene represents the heart of New Gupta Bakers, utilizing a warm, neutral color palette to create an inviting, tactile, and dependable atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWJQoLWPGJd8J68yhHM6flflojd7GzP35gYpKjYqclphdtoe7SYNuo4rwvGfR-cfHSQux9_bfhHDRKRUySnhYfoMPYFpQc7qoF--fXeul-pbJAQXJU-Kl817huVz_Y5kYt62YMh66RUpSx7CfDcpB3gVWwf7tbKIdK7ggUcqywXzHrLeDAEWSRShOY6vr_t5zYfU462cBhAqYqsL3_QpqmSshnxRvm-0jAR3xdCJiOjatxK7Mzg9R0f4FdM9EYNChV0UBKUou-Mu4"/>
+</div>
+<div class="p-sm flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Daily Fresh Sourdough</h3>
+<span class="font-bold text-primary text-body-lg">₹120</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md flex-grow">Traditional crusty sourdough baked fresh every morning at 6 AM.</p>
+<button class="w-full flex justify-center items-center gap-xs py-3 rounded-lg bg-[#25D366] text-white font-label-md text-label-md hover:opacity-90 active:scale-95 transition-all">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">chat</span>
+                            Inquire on WhatsApp
+                        </button>
+</div>
+</div>
+</div>
+<!-- Load More Action -->
+<div class="mt-xl text-center">
+<button class="px-xl py-4 rounded-xl border-2 border-primary text-primary font-bold hover:bg-primary-container/10 transition-all active:scale-95">
+                    View Entire Menu
+                </button>
+</div>
+</section>
+<!-- Trust Signal Bar -->
+<section class="bg-surface-container-low py-lg">
+<div class="px-gutter max-w-container-max mx-auto grid grid-cols-2 lg:grid-cols-4 gap-lg">
+<div class="flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary text-[40px] mb-xs">local_shipping</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Same-Day Delivery</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Across Lucknow city</p>
+</div>
+<div class="flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary text-[40px] mb-xs">bakery_dining</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Baked to Order</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Guaranteed fresh arrival</p>
+</div>
+<div class="flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary text-[40px] mb-xs">eco</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Premium Ingredients</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Organic &amp; Locally sourced</p>
+</div>
+<div class="flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary text-[40px] mb-xs">support_agent</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">WhatsApp Support</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Direct ordering &amp; tracking</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-xl bg-inverse-surface dark:bg-surface-container-lowest border-t border-outline-variant">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-lg px-gutter py-lg max-w-container-max mx-auto">
+<div>
+<div class="font-headline-sm text-headline-sm text-surface-bright mb-sm">New Gupta Bakers</div>
+<p class="font-body-md text-body-md text-surface-variant opacity-80 mb-md">Bringing the warmth of freshly baked goodness to the heart of Lucknow since the very beginning. Artisan quality, local love.</p>
+<div class="flex gap-sm">
+<a class="text-surface-variant hover:text-primary-fixed transition-opacity" href="#">
+<span class="material-symbols-outlined">social_leaderboard</span>
+</a>
+<a class="text-surface-variant hover:text-primary-fixed transition-opacity" href="#">
+<span class="material-symbols-outlined">camera</span>
+</a>
+</div>
+</div>
+<div class="flex flex-col gap-sm">
+<h5 class="font-label-md text-label-md text-tertiary-fixed-dim uppercase tracking-wider">Quick Links</h5>
+<a class="font-body-md text-body-md text-surface-variant opacity-80 hover:opacity-100 transition-opacity" href="#">Open: 9 AM - 10 PM</a>
+<a class="font-body-md text-body-md text-surface-variant opacity-80 hover:opacity-100 transition-opacity" href="#">17/18, Fruit Ln, Mohan Market, Road, Aminabad, Lucknow, Uttar Pradesh 226018</a>
+<a class="font-body-md text-body-md text-surface-variant opacity-80 hover:opacity-100 transition-opacity" href="#">Reviews</a>
+</div>
+<div class="flex flex-col gap-sm">
+<h5 class="font-label-md text-label-md text-tertiary-fixed-dim uppercase tracking-wider">Contact Us</h5>
+<p class="font-body-md text-body-md text-surface-variant opacity-80">+91 XXX XXX XXXX</p>
+<p class="font-body-md text-body-md text-surface-variant opacity-80">hello@newguptabakers.com</p>
+<div class="mt-sm p-sm bg-surface-container-highest/10 rounded-lg border border-outline-variant/20">
+<p class="font-label-md text-label-md text-surface-bright">Visit our Main Branch</p>
+<p class="font-body-md text-body-md text-surface-variant opacity-80">17/18, Fruit Ln, Mohan Market, Road, Aminabad, Lucknow, Uttar Pradesh 226018</p>
+</div>
+</div>
+</div>
+<div class="px-gutter py-sm border-t border-outline-variant/10 text-center">
+<p class="font-label-md text-label-md text-surface-variant opacity-60">© 2024 New Gupta Bakers. Aminabad, Lucknow. All rights reserved.</p>
+</div>
+</footer>
+<!-- FAB for quick contact on mobile -->
+<button class="fixed bottom-6 right-6 md:hidden w-14 h-14 bg-[#25D366] text-white rounded-full shadow-2xl flex items-center justify-center z-[100] active:scale-90 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">chat</span>
+</button>
+<script>
+        // Simple Interaction logic
+        document.querySelectorAll('button').forEach(button => {
+            button.addEventListener('click', function() {
+                this.classList.add('scale-95');
+                setTimeout(() => this.classList.remove('scale-95'), 150);
+            });
+        });
+
+        // Category pill toggle (visual only)
+        const pills = document.querySelectorAll('.flex-wrap button');
+        pills.forEach(pill => {
+            pill.addEventListener('click', () => {
+                pills.forEach(p => {
+                    p.classList.remove('bg-primary', 'text-on-primary', 'shadow-lg');
+                    p.classList.add('bg-surface-container-high', 'text-on-surface-variant');
+                });
+                pill.classList.remove('bg-surface-container-high', 'text-on-surface-variant');
+                pill.classList.add('bg-primary', 'text-on-primary', 'shadow-lg');
+            });
+        });
+    </script>
+</body></html>
